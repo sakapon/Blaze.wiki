@@ -1,3 +1,5 @@
+Provides classes for propositional logic.
+
 ## Formula
 
 - VariableFormula&lt;TStatement&gt;
