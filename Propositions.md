@@ -11,7 +11,7 @@
   - XorFormula (^)
 
 ## Usage
-A propositional variable is nullable, that is `bool?`.
+The truth value of a propositional variable is nullable, that is `bool?`.
 A formula can determine the truth value of a particular propositional variable.
 
 ```c#
