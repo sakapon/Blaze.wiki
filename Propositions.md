@@ -9,3 +9,16 @@
   - ImplicationFormula
   - EquivalenceFormula
   - XorFormula (^)
+
+## Usage
+A propositional variable is nullable, that is `bool?`.
+A formula can determine the truth value of a particular propositional variable.
+
+```c#
+var p = Variable("P");
+var q = Variable("Q");
+
+// p & (p => q) => q
+(p & Imply(p, q)).Determine(q);
+// q: true
+```
