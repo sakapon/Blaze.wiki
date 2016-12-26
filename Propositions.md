@@ -20,5 +20,5 @@ var q = Variable("Q");
 
 // p & (p => q) => q
 (p & Imply(p, q)).Determine(q);
-// q: true
+// q.Value: true
 ```
